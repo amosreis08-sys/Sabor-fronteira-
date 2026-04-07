@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabor da Fronteira — Linguiças & Pescados</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Float WA -->
+<a href="https://wa.me/5599186-3946" target="_blank" class="float-wa" aria-label="WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+    <path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/>
+  </svg>
+</a>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="bubbles" id="bubbles"></div>
+  <div class="fish-deco" style="top:15%;animation-duration:28s;animation-delay:0s;">🐟</div>
+  <div class="fish-deco" style="top:65%;animation-duration:22s;animation-delay:-10s;font-size:70px;">🐠</div>
+  <div class="hero-top-bar"></div>
+
+  <div class="hero-logo-wrap">
+    <div class="hero-logo-circle">🐟</div>
+    <div class="hero-sabor">Sabor da</div>
+  </div>
+
+  <h1 class="hero-title">FRONTEIRA</h1>
+  <p class="hero-sub">· Linguiças &amp; Pescados ·</p>
+  <p class="hero-tagline">alimentos e especiarias · Santa Maria – RS</p>
+  <div class="hero-divider"></div>
+
+  <div class="hero-chips">
+    <div class="chip"><span class="chip-icon">🚚</span> Delivery diário em Santa Maria</div>
+    <div class="chip"><span class="chip-icon">⭐</span> Produtos novos e selecionados</div>
+    <div class="chip"><span class="chip-icon">🧊</span> Filés crus e pré-prontos</div>
+  </div>
+
+  <div class="hero-btns">
+    <a href="#cardapio" class="btn-blue">Ver Cardápio</a>
+    <a href="https://wa.me/5555991863946" target="_blank" class="btn-orange">Fazer Pedido</a>
+  </div>
+
+  <a href="#cardapio" class="scroll-hint">
+    <span>Explorar</span>
+    <div class="chev"></div>
+  </a>
+</section>
+
+<!-- ══ NAV ══ -->
+<nav id="mainnav">
+  <div class="nav-inner">
+    <div class="nav-brand">🐟 FRONTEIRA</div>
+    <div class="nav-tabs">
+      <button class="nav-tab active" onclick="setTab(this,'todos')">Todos</button>
+      <button class="nav-tab" onclick="setTab(this,'files-crus')">Filés Crus</button>
+      <button class="nav-tab" onclick="setTab(this,'files-prontos')">Pré-Prontos</button>
+      <button class="nav-tab" onclick="setTab(this,'inteiros')">P. Inteiros</button>
+      <button class="nav-tab" onclick="setTab(this,'camarao')">Camarões</button>
+      <button class="nav-tab" onclick="setTab(this,'bolinhos')">Bolinhos</button>
+      <button class="nav-tab" onclick="setTab(this,'sushi')">Insumos Sushi</button>
+    </div>
+    <a href="https://wa.me/5555991863946" target="_blank" class="nav-wa">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+      Pedir
+    </a>
+  </div>
+</nav>
+
+<!-- ══ CARDÁPIO ══ -->
+<div id="cardapio" style="background:var(--dark);">
+<div class="sec-wrap">
+  <div class="sec-label">Cardápio Completo</div>
+  <h2 class="sec-title">Nossos <em>Produtos</em></h2>
+  <p class="sec-desc">Qualidade e frescor direto na sua mesa — entregamos em todos os bairros</p>
+
+  <div class="cat-bar">
+    <button class="cat-btn active" onclick="filter('todos',this)">🐟 Todos</button>
+    <button class="cat-btn" onclick="filter('files-crus',this)">Filés Crus</button>
+    <button class="cat-btn" onclick="filter('files-prontos',this)">Pré-Prontos</button>
+    <button class="cat-btn" onclick="filter('inteiros',this)">P. Inteiros</button>
+    <button class="cat-btn" onclick="filter('camarao',this)">Camarões</button>
+    <button class="cat-btn" onclick="filter('bolinhos',this)">Bolinhos</button>
+    <button class="cat-btn" onclick="filter('sushi',this)">Insumos Sushi</button>
+  </div>
+
+  <!-- ── FILÉS CRUS ── -->
+  <div class="cat-header blue show-cat" data-cat="files-crus">
+    <div class="cat-header-icon">🐟</div>
+    <div>
+      <div class="cat-header-name">Filés Crus</div>
+      <div class="cat-header-desc">Filés totalmente limpos, sem espinhos e sem pele</div>
+    </div>
+  </div>
+  <div class="prod-grid">
+
+    <div class="prod-card show" data-cat="files-crus">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=600&q=80" alt="Filé de Traíra" loading="lazy">
+        <div class="prod-badge blue">Filé Cru</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Filé de Traíra</div>
+        <div class="prod-detail">Filé totalmente limpo. Fresco e de qualidade selecionada.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 48,90 <span class="prod-unit">/ kg</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Filé de Traíra" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="files-crus">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=600&q=80" alt="Filé de Tilápia" loading="lazy">
+        <div class="prod-badge blue">Filé Cru</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Filé de Tilápia</div>
+        <div class="prod-detail">Filé totalmente limpo e sem espinhos. Ideal para diversas preparações.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 56,90 <span class="prod-unit">/ kg</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Filé de Tilápia" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="files-crus">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1556909172-8c2f041fca1e?w=600&q=80" alt="Filé de Panga Premium" loading="lazy">
+        <div class="prod-badge blue">Filé Cru</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Filé de Panga Premium</div>
+        <div class="prod-detail">Filé totalmente limpo, sem espinhos, sem pele e sem gordura. Premium!</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 39,90 <span class="prod-unit">/ kg</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Filé de Panga Premium" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="files-crus">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=600&q=80" alt="Filé de Anjo" loading="lazy">
+        <div class="prod-badge blue">Filé Cru</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Filé de Anjo</div>
+        <div class="prod-detail">Filé totalmente limpo e sem espinhos. Sabor suave e textura firme.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 49,90 <span class="prod-unit">/ kg</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Filé de Anjo" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="files-crus">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=600&q=80" alt="Filé de Salmão" loading="lazy">
+        <div class="prod-badge yellow">⭐ Premium</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Filé de Salmão Premium</div>
+        <div class="prod-detail">Salmão chileno, totalmente limpo e drenado. A escolha nobre!</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 119,90 <span class="prod-unit">/ kg</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Filé de Salmão Premium" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /filés crus grid -->
+
+  <!-- ── FILÉS PRÉ-PRONTOS ── -->
+  <div class="cat-header orange show-cat" data-cat="files-prontos">
+    <div class="cat-header-icon">🍳</div>
+    <div>
+      <div class="cat-header-name">Filés Pré-Prontos</div>
+      <div class="cat-header-desc">Já temperados e empanados — só fritar!</div>
+    </div>
+  </div>
+  <div class="prod-grid">
+
+    <div class="prod-card show" data-cat="files-prontos">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=600&q=80" alt="Traíra Empanada" loading="lazy">
+        <div class="prod-badge orange">Pré-Pronto</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Filé de Traíra Empanada</div>
+        <div class="prod-detail">Filé totalmente pré-pronto, já temperado. Só fritar — praticidade total!</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 59,90 <span class="prod-unit">/ kg</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Filé de Traíra Empanada" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="files-prontos">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1558030137-a56c1b004fa3?w=600&q=80" alt="Tilápia Empanada" loading="lazy">
+        <div class="prod-badge orange">Pré-Pronto</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Filé de Tilápia Empanada</div>
+        <div class="prod-detail">Filé totalmente pré-pronto, já temperado. Só fritar — rápido e delicioso!</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 69,90 <span class="prod-unit">/ kg</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Filé de Tilápia Empanada" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ── PEIXES INTEIROS ── -->
+  <div class="cat-header teal show-cat" data-cat="inteiros">
+    <div class="cat-header-icon">🐡</div>
+    <div>
+      <div class="cat-header-name">Peixes Inteiros</div>
+      <div class="cat-header-desc">Peixe limpo e já eviscerado</div>
+    </div>
+  </div>
+  <div class="prod-grid">
+
+    <div class="prod-card show" data-cat="inteiros">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?w=600&q=80" alt="Tambaqui Inteiro" loading="lazy">
+        <div class="prod-badge teal">Inteiro</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Tambaqui Inteiro</div>
+        <div class="prod-detail">Peixe limpo, já eviscerado. Sabor incomparável na grelha ou assado.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 39,90 <span class="prod-unit">/ kg</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Tambaqui Inteiro" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="inteiros">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1499125562588-29fb8a56b5d5?w=600&q=80" alt="Trainha Inteira" loading="lazy">
+        <div class="prod-badge teal">Inteiro</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Trainha Inteira</div>
+        <div class="prod-detail">Peixe limpo, já eviscerado. Ideal para fritar ou assar inteiro.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 33,90 <span class="prod-unit">/ kg</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Trainha Inteira" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="inteiros">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1601142634808-38923eb7c560?w=600&q=80" alt="Piava Inteira" loading="lazy">
+        <div class="prod-badge teal">Inteiro</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Piava Inteira</div>
+        <div class="prod-detail">Peixe limpo, já eviscerado. Sabor delicado e muito apreciado.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 49,90 <span class="prod-unit">/ kg</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Piava Inteira" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="inteiros">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1612197527762-8cfb4b200cfb?w=600&q=80" alt="Traíra Inteira" loading="lazy">
+        <div class="prod-badge teal">Inteiro</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Traíra Inteira</div>
+        <div class="prod-detail">Peixe limpo, já eviscerado. Clássico da culinária gaúcha.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 37,90 <span class="prod-unit">/ kg</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Traíra Inteira" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ── CAMARÕES ── -->
+  <div class="cat-header blue show-cat" data-cat="camarao" style="background:linear-gradient(135deg,#1a0050,#100040);border-left-color:#9C27B0;">
+    <div class="cat-header-icon">🦐</div>
+    <div>
+      <div class="cat-header-name">Camarões</div>
+      <div class="cat-header-desc">Limpos, descascados, drenados — pacotes com 400g</div>
+    </div>
+  </div>
+  <div class="prod-grid">
+
+    <div class="prod-card show" data-cat="camarao">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1606731219412-2fc33b02da88?w=600&q=80" alt="Camarão 7 Barbas" loading="lazy">
+        <div class="prod-badge blue">Limpo</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Camarão 7 Barbas P</div>
+        <div class="prod-detail">Limpo e descascado. Perfeito para caldos, risotos e molhos.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 49,90 <span class="prod-unit">/ kg</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Camarão 7 Barbas P" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="camarao">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=600&q=80" alt="Camarão GGG Argentino" loading="lazy">
+        <div class="prod-badge blue">400g / pcte</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">GGG Argentino Eviscerado</div>
+        <div class="prod-detail">Limpo, descascado, drenado e eviscerado — costas abertas. Pacote com 400g.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 49,90 <span class="prod-unit">/ pcte</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir GGG Argentino Eviscerado" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="camarao">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=600&q=80" alt="Camarão GG Cozido" loading="lazy">
+        <div class="prod-badge green">Pré-Cozido</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">GG Argentino Cozido Eviscerado</div>
+        <div class="prod-detail">Limpo, descascado, drenado, eviscerado e pré-cozido — costas abertas. Pacote 400g.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 56,90 <span class="prod-unit">/ pcte</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir GG Argentino Cozido Eviscerado" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="camarao">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1559737558-2f5a35f452b5?w=600&q=80" alt="EXGGG Argentino" loading="lazy">
+        <div class="prod-badge yellow">⭐ EXGGG</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">EXGGG Argentino Eviscerado</div>
+        <div class="prod-detail">Tamanho extra gigante! Limpo, descascado e eviscerado. Pacote com 400g.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 69,90 <span class="prod-unit">/ pcte</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir EXGGG Argentino Eviscerado" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ── BOLINHOS ── -->
+  <div class="cat-header green show-cat" data-cat="bolinhos">
+    <div class="cat-header-icon">🟡</div>
+    <div>
+      <div class="cat-header-name">Bolinhos</div>
+      <div class="cat-header-desc">Prontos para fritar — também podem ir na AirFryer!</div>
+    </div>
+  </div>
+  <div class="prod-grid">
+
+    <div class="prod-card show" data-cat="bolinhos">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?w=600&q=80" alt="Bolinho de Bacalhau" loading="lazy">
+        <div class="prod-badge yellow">10 unidades</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Bolinho de Bacalhau</div>
+        <div class="prod-detail">Importado norueguês. Pacote com 10 unidades. Qualidade premium garantida!</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 34,90 <span class="prod-unit">/ pcte</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Bolinho de Bacalhau" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="bolinhos">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1606851091851-e8c8c0fca5ba?w=600&q=80" alt="Bolinho de Tilápia" loading="lazy">
+        <div class="prod-badge green">AirFryer ✓</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Bolinho de Tilápia</div>
+        <div class="prod-detail">Pré-pronto, pode ser feito na AirFryer! Pacote com 10 unidades. Rápido e saboroso.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 24,90 <span class="prod-unit">/ pcte</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Bolinho de Tilápia" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ── INSUMOS SUSHI ── -->
+  <div class="cat-header yellow show-cat" data-cat="sushi">
+    <div class="cat-header-icon">🍣</div>
+    <div>
+      <div class="cat-header-name">Insumos para Sushi</div>
+      <div class="cat-header-desc">Para quem ama preparar o próprio sushi em casa!</div>
+    </div>
+  </div>
+  <div class="prod-grid">
+
+    <div class="prod-card show" data-cat="sushi">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1617196034183-421b4040ed20?w=600&q=80" alt="Alga Nori 10 folhas" loading="lazy">
+        <div class="prod-badge teal">10 folhas</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Alga Nori — 10 folhas</div>
+        <div class="prod-detail">Alga Nori Maki para sushi. Pacote com 10 folhas. Qualidade garantida.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 21,90 <span class="prod-unit">/ pcte</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Alga Nori 10 folhas" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="sushi">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1562802378-063ec186a863?w=600&q=80" alt="Alga Nori Red 50 folhas" loading="lazy">
+        <div class="prod-badge orange">50 folhas</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Alga Nori Red — 50 folhas</div>
+        <div class="prod-detail">Alga Nori vermelha Maki. Pacote com 50 folhas. Ótimo custo-benefício!</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 54,90 <span class="prod-unit">/ pcte</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Alga Nori Red 50 folhas" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="sushi">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1617196034099-5834d5b7d6e3?w=600&q=80" alt="Alga Nori Green 50 folhas" loading="lazy">
+        <div class="prod-badge green">50 folhas</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Alga Nori Green — 50 folhas</div>
+        <div class="prod-detail">Alga Nori verde Maki. Pacote com 50 folhas. Para sushi profissional em casa!</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 59,90 <span class="prod-unit">/ pcte</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Alga Nori Green 50 folhas" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="sushi">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1548869206-93b036e00f7b?w=600&q=80" alt="Farinha Panko 1kg" loading="lazy">
+        <div class="prod-badge yellow">1 kg</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Farinha Panko — 1 kg</div>
+        <div class="prod-detail">Farinha Panko Maki 1kg. Para empanar com leveza e crocância perfeita.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 29,90 <span class="prod-unit">/ pcte</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Farinha Panko 1kg" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="sushi">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=600&q=80" alt="Wasabi 100g" loading="lazy">
+        <div class="prod-badge green">100g</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Wasabi — 100g</div>
+        <div class="prod-detail">Wasabi Maki em pó, 100g. O tempero essencial para o seu sushi perfeito!</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 17,90 <span class="prod-unit">/ pcte</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Wasabi 100g" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card show" data-cat="sushi">
+      <div class="prod-img-wrap">
+        <img class="prod-img" src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=600&q=80" alt="Esteira de Bambu 27x27" loading="lazy">
+        <div class="prod-badge yellow">27×27 cm</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">Esteira de Bambu — 27×27</div>
+        <div class="prod-detail">Esteira para enrolar sushi 27×27 cm. Durável, higiênica e fácil de usar.</div>
+        <div class="prod-footer">
+          <div class="prod-price">R$ 23,90 <span class="prod-unit">/ un</span></div>
+          <a href="https://wa.me/5555991863946?text=Olá! Quero pedir Esteira de Bambu 27x27" class="prod-btn" target="_blank">
+            <svg viewBox="0 0 32 32"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.493.662 4.831 1.816 6.85L2 30l7.363-1.793A13.942 13.942 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm6.351 19.926c-.347-.173-2.056-1.014-2.376-1.129-.32-.12-.552-.173-.784.173-.232.347-.898 1.129-1.101 1.362-.203.232-.406.26-.752.087-.347-.173-1.464-.54-2.788-1.721-1.03-.918-1.726-2.051-1.929-2.398-.203-.347-.022-.535.152-.707.156-.155.347-.405.52-.607.173-.203.23-.347.347-.578.116-.232.058-.434-.029-.607-.087-.173-.784-1.89-1.073-2.589-.283-.68-.57-.587-.784-.598l-.666-.012a1.28 1.28 0 00-.926.434c-.32.347-1.217 1.189-1.217 2.9s1.246 3.363 1.42 3.595c.173.231 2.452 3.742 5.941 5.248.83.358 1.478.572 1.983.732.834.265 1.593.228 2.193.138.67-.1 2.058-.84 2.348-1.652.29-.811.29-1.508.203-1.652-.086-.145-.318-.232-.665-.405z"/></svg>
+            Pedir
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+</div>
+
+<!-- ══ PAGAMENTO BANNER ══ -->
+<div class="pag-banner">
+  <div class="pag-banner-inner">
+    <div class="pag-title">💳 Parcele em até 4x sem juros!</div>
+    <p style="color:rgba(255,255,255,.8);font-size:13px;">Nos cartões Visa ou Mastercard — sem acréscimos</p>
+    <div class="pag-methods">
+      <div class="pag-pill">💳 Visa</div>
+      <div class="pag-pill">💳 Mastercard</div>
+      <div class="pag-pill">📱 Pix</div>
+      <div class="pag-pill">💵 Dinheiro</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ INFO / CONTATO ══ -->
+<div class="info-strip">
+  <div class="info-inner">
+    <div>
+      <div class="sec-label" style="color:var(--blue2)">Delivery & Contato</div>
+      <h2 class="info-title">Entregamos no<br><em>conforto da sua casa</em></h2>
+      <p class="info-text">Delivery diário em todos os bairros de Santa Maria – RS. Produtos frescos e selecionados, do mar até a sua mesa com qualidade e rapidez.</p>
+      <ul class="info-list">
+        <li><div class="info-icon-box">🚚</div> Delivery em todos os bairros de Santa Maria</li>
+        <li><div class="info-icon-box">🧊</div> Filés crus, pré-prontos, inteiros e frutos do mar</li>
+        <li><div class="info-icon-box">📍</div> Rua Domingos Dalla Costa, 27 — Pé de Plátano</li>
+        <li><div class="info-icon-box">⭐</div> Produtos novos e selecionados sempre</li>
+      </ul>
+    </div>
+    <div class="contact-cards">
+      <p style="font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">Fale conosco</p>
+      <a href="https://wa.me/5555991863946" class="contact-card" target="_blank">
+        <div class="contact-card-icon">📱</div>
+        <div>
+          <div class="contact-card-label">WhatsApp · Delivery</div>
+          <div class="contact-card-val">(55) 99186-3946</div>
+        </div>
+      </a>
+      <a href="tel:5555991863946" class="contact-card">
+        <div class="contact-card-icon">📞</div>
+        <div>
+          <div class="contact-card-label">Telefone</div>
+          <div class="contact-card-val">(55) 99186-3946</div>
+        </div>
+      </a>
+      <a href="https://instagram.com/sabordafronteirasm" class="contact-card" target="_blank">
+        <div class="contact-card-icon">📸</div>
+        <div>
+          <div class="contact-card-label">Instagram</div>
+          <div class="contact-card-val">@sabordafronteirasm</div>
+        </div>
+      </a>
+      <a href="https://wa.me/5555991863946?text=Olá! Quero fazer um pedido no Sabor da Fronteira 🐟" class="btn-blue" target="_blank" style="text-align:center;display:block;margin-top:4px;border-radius:6px;">
+        🐟 Fazer Pedido Agora
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ══ HORÁRIOS ══ -->
+<div class="hours-bg">
+<div class="sec-wrap">
+  <div class="sec-label">Funcionamento</div>
+  <h2 class="sec-title">Horários de <em>Atendimento</em></h2>
+  <p class="sec-desc">Seção de Peixes — estamos esperando por você!</p>
+  <div class="hours-grid">
+    <div class="hour-card">
+      <div class="hour-emoji">☀️</div>
+      <div class="hour-day">Segunda a Sábado</div>
+      <div class="hour-time">8h30 → 21h</div>
+      <div class="hour-badge">Aberto</div>
+    </div>
+    <div class="hour-card">
+      <div class="hour-emoji">🌅</div>
+      <div class="hour-day">Domingo</div>
+      <div class="hour-time">9h → 16h</div>
+      <div class="hour-badge">Aberto</div>
+    </div>
+    <div class="hour-card">
+      <div class="hour-emoji">🚚</div>
+      <div class="hour-day">Delivery</div>
+      <div class="hour-time">Diário</div>
+      <div class="hour-badge">Todos os bairros</div>
+    </div>
+    <div class="hour-card">
+      <div class="hour-emoji">📍</div>
+      <div class="hour-day">Endereço</div>
+      <div class="hour-time" style="font-size:.85rem;color:var(--muted)">R. Domingos Dalla Costa, 27</div>
+      <div class="hour-badge">Pé de Plátano</div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="foot-brand">SABOR DA FRONTEIRA</div>
+  <div class="foot-sub">· Linguiças &amp; Pescados · Alimentos e Especiarias ·</div>
+  <div class="foot-line"></div>
+  <div class="foot-info">
+    📍 Rua Domingos Dalla Costa, 27 — Pé de Plátano · Santa Maria – RS<br>
+    📱 (55) 99186-3946 · 📸 @sabordafronteirasm<br>
+    🕐 Seg–Sáb: 8h30 às 21h · Dom: 9h às 16h<br>
+    🚚 Delivery diário em todos os bairros de Santa Maria
+  </div>
+  <div class="foot-copy">© 2026 Sabor da Fronteira · Todos os direitos reservados</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
